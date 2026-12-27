@@ -1,9 +1,9 @@
 class Ripe < Formula
   desc "See and update every outdated app on your Mac"
   homepage "https://github.com/imrajyavardhan12/ripe"
-  url "https://github.com/imrajyavardhan12/ripe/releases/download/v0.5.0/ripe-0.5.0-universal-macos.tar.gz"
-  version "0.5.0"
-  sha256 "1d54d7fd91295e36c6a5cfa9c1342c4521efbcb90d11aee4101970e44a3a6b86"
+  url "https://github.com/imrajyavardhan12/ripe/releases/download/v0.5.1/ripe-0.5.1-universal-macos.tar.gz"
+  version "0.5.1"
+  sha256 "6bfd5c30981a84afe89f54df91a799063a6043432914dab383e70fbfd065a7f0"
   license "MIT"
 
   depends_on macos: :sonoma
